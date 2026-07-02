@@ -1,0 +1,26 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime logs and generated EEG data
+logs/*
+!logs/README.md
+
+data/*
+!data/README.md
+
+# Temporary/editor files
+.vscode/
+.idea/
+*.tmp
+*.bak
+~$*
+
+# Local corrupted/legacy notes kept only for reference
+docs/笔记.md
+
+# OS files
+Thumbs.db
+Desktop.ini
